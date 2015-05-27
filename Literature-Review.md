@@ -1,5 +1,5 @@
 ### Papers on networks with Chinese Characters
-I have been able to find a few papers written about networks formed by Radicals and Chinese Characters[3-5]; but there's been only one that analyzes the network of Chinese Characters and Words that they form[1,2].
+I have been able to find a few papers written about networks formed by Radicals and Chinese Characters[3-5]; but there's been only a couple that analyze the network of Chinese Characters and Words that they form[1,2].
 
  * [1] - [Network of two-Chinese-character compound words in Japanese language](http://arxiv.org/pdf/0902.4060.pdf) - Ken Yamamoto and Yoshihiro Yamazaki
  * [2] - [An empirical study on Chinese word-word network based on complex network theory](http://en.cnki.com.cn/Article_en/CJFDTOTAL-DLHS200804004.htm) - WANG Jian-wei,RONG Li-li

@@ -8,6 +8,6 @@ I have been able to find a few papers written about networks formed by Radicals 
  * [5] - [Characterizing of Chinese Lexical Networks](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7000254)
 
 ### Papers on Etymological Networks in other languages (English)
-I have not finishes the literature review here, but I found that professor Starling Hunter at CMU Quatar has written several papers doing techniques related to this [20-23].
+I have not finished the literature review on this area, but I found that professor Starling Hunter at CMU Quatar has written several papers doing techniques related to this [20-23].
  * [20] - [A Novel Method of Network Text Analysis](http://file.scirp.org/Html/12-1640215_46791.htm) - Starling Hunter
  * [21,22,23] - A Network Text Analysis of Conrad’s Heart of Darkness**;** A Network Text Analysis of Fight Club**;** Center of Attention: A Network Text Analysis of American Sniper **-** Starling Hunter
